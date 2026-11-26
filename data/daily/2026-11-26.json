@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-26",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 1051,
+  "macros": {
+    "protein_g": 54.9,
+    "carbs_g": 166.7,
+    "fat_g": 24.0
+  },
+  "meals": [
+    {
+      "id": "all_day",
+      "name": "Cả ngày (gom chung)",
+      "time": "",
+      "items": [
+        {
+          "name": "Cơm gạo lứt nấu chín",
+          "amount_g": 130,
+          "calories": 144,
+          "protein_g": 3.4,
+          "carbs_g": 29.9,
+          "fat_g": 1.2
+        },
+        {
+          "name": "Món bí ngòi + cà rốt + cà chua + ức gà + dầu (130g cân sống, ~12.4% nồi 1045g sống: bí 300, cà rốt 260, cà chua 125, gà 350, dầu 10; bot ước tính)",
+          "amount_g": 130,
+          "calories": 86,
+          "protein_g": 10.7,
+          "carbs_g": 4.9,
+          "fat_g": 2.6
+        },
+        {
+          "name": "Lõi vai heo luộc chín (~80g ước tính)",
+          "amount_g": 80,
+          "calories": 160,
+          "protein_g": 21.6,
+          "carbs_g": 0,
+          "fat_g": 8
+        },
+        {
+          "name": "Ổi (470g ước tính)",
+          "amount_g": 470,
+          "calories": 320,
+          "protein_g": 12,
+          "carbs_g": 67.2,
+          "fat_g": 4.5
+        },
+        {
+          "name": "Quýt (1 quả ~88g)",
+          "amount_g": 88,
+          "calories": 47,
+          "protein_g": 0.7,
+          "carbs_g": 11.7,
+          "fat_g": 0.3
+        },
+        {
+          "name": "Cà phê sữa tươi có đường Circle K size L (~450ml ước tính)",
+          "amount_g": 450,
+          "calories": 200,
+          "protein_g": 6,
+          "carbs_g": 28,
+          "fat_g": 7
+        },
+        {
+          "name": "Táo (1 quả ~180g)",
+          "amount_g": 180,
+          "calories": 94,
+          "protein_g": 0.5,
+          "carbs_g": 25,
+          "fat_g": 0.4
+        }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": ""
+}
