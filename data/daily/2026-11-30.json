@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 627,
+  "macros": {
+    "protein_g": 74.3,
+    "carbs_g": 51.8,
+    "fat_g": 14.5
+  },
+  "meals": [
+    {
+      "id": "lunch",
+      "name": "Trưa (chuẩn bị từ 29/11): ức gà, cơm gạo lứt, nấm kim châm, súp lơ, cà chua, kim chi",
+      "time": "12:00",
+      "items": [
+        {"name": "Cà chua", "amount_g": 113, "calories": 20, "protein_g": 1, "carbs_g": 4.4, "fat_g": 0.2},
+        {"name": "Nấm kim châm", "amount_g": 189, "calories": 70, "protein_g": 5, "carbs_g": 14.6, "fat_g": 0.5},
+        {"name": "Ức gà (cân sống)", "amount_g": 275, "calories": 330, "protein_g": 61.9, "carbs_g": 0, "fat_g": 7.2},
+        {"name": "Súp lơ xanh", "amount_g": 109, "calories": 37, "protein_g": 3.1, "carbs_g": 7.2, "fat_g": 0.4},
+        {"name": "Kim chi", "amount_g": 89, "calories": 13, "protein_g": 1, "carbs_g": 2.1, "fat_g": 0.4},
+        {"name": "Cơm gạo lứt (đã nấu)", "amount_g": 100, "calories": 112, "protein_g": 2.3, "carbs_g": 23.5, "fat_g": 0.8},
+        {"name": "Dầu ăn", "amount_g": 5, "calories": 45, "protein_g": 0, "carbs_g": 0, "fat_g": 5}
+      ]
+    }
+  ],
+  "workout": {"completed": false, "session_name": "", "duration_minutes": 0, "total_volume_kg": 0, "exercises": []},
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": "Bữa trưa chuẩn bị tối 29/11. Ức gà tính theo cân sống; chưa gồm gia vị/nước sốt."
+}
