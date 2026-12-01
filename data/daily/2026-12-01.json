@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 566,
+  "macros": {
+    "protein_g": 69.9,
+    "carbs_g": 40.6,
+    "fat_g": 12.7
+  },
+  "meals": [
+    {
+      "id": "meal1",
+      "name": "Cơm gạo lứt, ức gà, hành tây, sụn",
+      "time": "",
+      "items": [
+        {
+          "name": "Cơm gạo lứt (đã nấu)",
+          "amount_g": 100,
+          "calories": 112,
+          "protein_g": 2.3,
+          "carbs_g": 23.5,
+          "fat_g": 0.8
+        },
+        {
+          "name": "Ức gà (cân sống)",
+          "amount_g": 167,
+          "calories": 200,
+          "protein_g": 37.6,
+          "carbs_g": 0,
+          "fat_g": 4.3
+        },
+        {
+          "name": "Hành tây",
+          "amount_g": 185,
+          "calories": 74,
+          "protein_g": 2,
+          "carbs_g": 17.1,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Sụn gà (ước tính)",
+          "amount_g": 164,
+          "calories": 180,
+          "protein_g": 28,
+          "carbs_g": 0,
+          "fat_g": 7.4
+        }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": "Sụn giả định là sụn gà (~110 kcal/100g); chưa gồm gia vị/dầu."
+}
