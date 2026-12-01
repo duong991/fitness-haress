@@ -2,16 +2,16 @@
   "date": "2026-12-01",
   "weight_kg": null,
   "calories_target": 1430,
-  "calories_consumed": 566,
+  "calories_consumed": 599,
   "macros": {
-    "protein_g": 69.9,
+    "protein_g": 74.7,
     "carbs_g": 40.6,
-    "fat_g": 12.7
+    "fat_g": 13.5
   },
   "meals": [
     {
       "id": "meal1",
-      "name": "Cơm gạo lứt, ức gà, hành tây, sụn",
+      "name": "Cơm gạo lứt, ức gà, hành tây, sụn heo",
       "time": "",
       "items": [
         {
@@ -39,12 +39,12 @@
           "fat_g": 0.2
         },
         {
-          "name": "Sụn gà (ước tính)",
+          "name": "Sụn heo (ước tính ~130 kcal/100g)",
           "amount_g": 164,
-          "calories": 180,
-          "protein_g": 28,
+          "calories": 213,
+          "protein_g": 32.8,
           "carbs_g": 0,
-          "fat_g": 7.4
+          "fat_g": 8.2
         }
       ]
     }
@@ -58,5 +58,5 @@
   },
   "steps": 0,
   "steps_target": 7000,
-  "notes": "Sụn giả định là sụn gà (~110 kcal/100g); chưa gồm gia vị/dầu."
+  "notes": "Sụn heo ước tính ~130 kcal/100g; chưa gồm gia vị/dầu."
 }
