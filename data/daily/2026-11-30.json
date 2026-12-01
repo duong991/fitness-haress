@@ -2,11 +2,11 @@
   "date": "2026-11-30",
   "weight_kg": null,
   "calories_target": 1430,
-  "calories_consumed": 627,
+  "calories_consumed": 1235,
   "macros": {
-    "protein_g": 74.3,
-    "carbs_g": 51.8,
-    "fat_g": 14.5
+    "protein_g": 114.0,
+    "carbs_g": 139.7,
+    "fat_g": 24.3
   },
   "meals": [
     {
@@ -14,18 +14,158 @@
       "name": "Trưa (chuẩn bị từ 29/11): ức gà, cơm gạo lứt, nấm kim châm, súp lơ, cà chua, kim chi",
       "time": "12:00",
       "items": [
-        {"name": "Cà chua", "amount_g": 113, "calories": 20, "protein_g": 1, "carbs_g": 4.4, "fat_g": 0.2},
-        {"name": "Nấm kim châm", "amount_g": 189, "calories": 70, "protein_g": 5, "carbs_g": 14.6, "fat_g": 0.5},
-        {"name": "Ức gà (cân sống)", "amount_g": 275, "calories": 330, "protein_g": 61.9, "carbs_g": 0, "fat_g": 7.2},
-        {"name": "Súp lơ xanh", "amount_g": 109, "calories": 37, "protein_g": 3.1, "carbs_g": 7.2, "fat_g": 0.4},
-        {"name": "Kim chi", "amount_g": 89, "calories": 13, "protein_g": 1, "carbs_g": 2.1, "fat_g": 0.4},
-        {"name": "Cơm gạo lứt (đã nấu)", "amount_g": 100, "calories": 112, "protein_g": 2.3, "carbs_g": 23.5, "fat_g": 0.8},
-        {"name": "Dầu ăn", "amount_g": 5, "calories": 45, "protein_g": 0, "carbs_g": 0, "fat_g": 5}
+        {
+          "name": "Cà chua",
+          "amount_g": 113,
+          "calories": 20,
+          "protein_g": 1,
+          "carbs_g": 4.4,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Nấm kim châm",
+          "amount_g": 189,
+          "calories": 70,
+          "protein_g": 5,
+          "carbs_g": 14.6,
+          "fat_g": 0.5
+        },
+        {
+          "name": "Ức gà (cân sống)",
+          "amount_g": 275,
+          "calories": 330,
+          "protein_g": 61.9,
+          "carbs_g": 0,
+          "fat_g": 7.2
+        },
+        {
+          "name": "Súp lơ xanh",
+          "amount_g": 109,
+          "calories": 37,
+          "protein_g": 3.1,
+          "carbs_g": 7.2,
+          "fat_g": 0.4
+        },
+        {
+          "name": "Kim chi",
+          "amount_g": 89,
+          "calories": 13,
+          "protein_g": 1,
+          "carbs_g": 2.1,
+          "fat_g": 0.4
+        },
+        {
+          "name": "Cơm gạo lứt (đã nấu)",
+          "amount_g": 100,
+          "calories": 112,
+          "protein_g": 2.3,
+          "carbs_g": 23.5,
+          "fat_g": 0.8
+        },
+        {
+          "name": "Dầu ăn",
+          "amount_g": 5,
+          "calories": 45,
+          "protein_g": 0,
+          "carbs_g": 0,
+          "fat_g": 5
+        }
+      ]
+    },
+    {
+      "id": "snack_dumpling",
+      "name": "Sủi cảo",
+      "time": "",
+      "items": [
+        {
+          "name": "Sủi cảo (150 kcal/100g, macro ước tính)",
+          "amount_g": 100,
+          "calories": 150,
+          "protein_g": 7,
+          "carbs_g": 20,
+          "fat_g": 4.5
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "name": "Ức gà, cà chua, kim chi, mì soba",
+      "time": "",
+      "items": [
+        {
+          "name": "Ức gà (cân sống)",
+          "amount_g": 100,
+          "calories": 120,
+          "protein_g": 22.5,
+          "carbs_g": 0,
+          "fat_g": 2.6
+        },
+        {
+          "name": "Cà chua",
+          "amount_g": 110,
+          "calories": 20,
+          "protein_g": 1,
+          "carbs_g": 4.3,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Kim chi",
+          "amount_g": 50,
+          "calories": 7,
+          "protein_g": 0.6,
+          "carbs_g": 1.2,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Mì soba khô (nhãn: 341 kcal/100g)",
+          "amount_g": 60,
+          "calories": 205,
+          "protein_g": 7.9,
+          "carbs_g": 41.9,
+          "fat_g": 0.6
+        },
+        {
+          "name": "Dầu ăn",
+          "amount_g": 1,
+          "calories": 9,
+          "protein_g": 0,
+          "carbs_g": 0,
+          "fat_g": 1
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "name": "Nước dừa không đường + trân châu dừa (420g)",
+      "time": "",
+      "items": [
+        {
+          "name": "Nước dừa không đường (~350g)",
+          "amount_g": 350,
+          "calories": 67,
+          "protein_g": 0.7,
+          "carbs_g": 13,
+          "fat_g": 0.7
+        },
+        {
+          "name": "Trân châu/thạch dừa (~70g)",
+          "amount_g": 70,
+          "calories": 30,
+          "protein_g": 0,
+          "carbs_g": 7.5,
+          "fat_g": 0
+        }
       ]
     }
   ],
-  "workout": {"completed": false, "session_name": "", "duration_minutes": 0, "total_volume_kg": 0, "exercises": []},
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
   "steps": 0,
   "steps_target": 7000,
-  "notes": "Bữa trưa chuẩn bị tối 29/11. Ức gà tính theo cân sống; chưa gồm gia vị/nước sốt."
+  "notes": "Bữa trưa chuẩn bị tối 29/11. Ức gà tính theo cân sống; chưa gồm gia vị/nước sốt. Nước dừa ước tính 19 kcal/100g; trân châu dừa ~43 kcal/100g."
 }
