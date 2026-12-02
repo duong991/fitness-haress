@@ -2,11 +2,11 @@
   "date": "2026-12-02",
   "weight_kg": null,
   "calories_target": 1430,
-  "calories_consumed": 509,
+  "calories_consumed": 778,
   "macros": {
-    "protein_g": 32.6,
-    "carbs_g": 64.7,
-    "fat_g": 13.7
+    "protein_g": 46.9,
+    "carbs_g": 102.3,
+    "fat_g": 20.3
   },
   "meals": [
     {
@@ -14,12 +14,54 @@
       "name": "Cơm + sụn heo hầm rau củ",
       "time": "",
       "items": [
-        { "name": "Cơm trắng (đã nấu)", "amount_g": 100, "calories": 130, "protein_g": 2.7, "carbs_g": 28.2, "fat_g": 0.3 },
-        { "name": "Sụn heo đã chần (ước tính ~130 kcal/100g, cân sống)", "amount_g": 100.7, "calories": 131, "protein_g": 20.1, "carbs_g": 0, "fat_g": 5 },
-        { "name": "Hành khô", "amount_g": 5.4, "calories": 4, "protein_g": 0.1, "carbs_g": 0.9, "fat_g": 0 },
-        { "name": "Cà chua", "amount_g": 45.9, "calories": 8, "protein_g": 0.4, "carbs_g": 1.8, "fat_g": 0.1 },
-        { "name": "Cà rốt", "amount_g": 43.3, "calories": 18, "protein_g": 0.4, "carbs_g": 4.2, "fat_g": 0.1 },
-        { "name": "Bí ngòi", "amount_g": 84.6, "calories": 14, "protein_g": 1, "carbs_g": 2.6, "fat_g": 0.3 }
+        {
+          "name": "Cơm trắng (đã nấu)",
+          "amount_g": 100,
+          "calories": 130,
+          "protein_g": 2.7,
+          "carbs_g": 28.2,
+          "fat_g": 0.3
+        },
+        {
+          "name": "Sụn heo đã chần (ước tính ~130 kcal/100g, cân sống)",
+          "amount_g": 100.7,
+          "calories": 131,
+          "protein_g": 20.1,
+          "carbs_g": 0,
+          "fat_g": 5
+        },
+        {
+          "name": "Hành khô",
+          "amount_g": 5.4,
+          "calories": 4,
+          "protein_g": 0.1,
+          "carbs_g": 0.9,
+          "fat_g": 0
+        },
+        {
+          "name": "Cà chua",
+          "amount_g": 45.9,
+          "calories": 8,
+          "protein_g": 0.4,
+          "carbs_g": 1.8,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Cà rốt",
+          "amount_g": 43.3,
+          "calories": 18,
+          "protein_g": 0.4,
+          "carbs_g": 4.2,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Bí ngòi",
+          "amount_g": 84.6,
+          "calories": 14,
+          "protein_g": 1,
+          "carbs_g": 2.6,
+          "fat_g": 0.3
+        }
       ]
     },
     {
@@ -27,7 +69,44 @@
       "name": "Sữa đậu nành Vinamilk Super Soy",
       "time": "",
       "items": [
-        { "name": "Sữa đậu nành Vinamilk Super Soy (2 hộp ~180ml, 56.8 kcal/100ml)", "amount_g": 360, "calories": 204, "protein_g": 7.9, "carbs_g": 27, "fat_g": 7.9 }
+        {
+          "name": "Sữa đậu nành Vinamilk Super Soy (2 hộp ~180ml, 56.8 kcal/100ml)",
+          "amount_g": 360,
+          "calories": 204,
+          "protein_g": 7.9,
+          "carbs_g": 27,
+          "fat_g": 7.9
+        }
+      ]
+    },
+    {
+      "id": "meal3",
+      "name": "Bánh mì",
+      "time": "",
+      "items": [
+        {
+          "name": "Bánh mì (nhãn: 278 kcal/100g, P 17.2, C 40.2, F 4.4)",
+          "amount_g": 60,
+          "calories": 167,
+          "protein_g": 10.3,
+          "carbs_g": 24.1,
+          "fat_g": 2.6
+        }
+      ]
+    },
+    {
+      "id": "meal4",
+      "name": "Sữa đậu nành Vinamilk Super Soy",
+      "time": "",
+      "items": [
+        {
+          "name": "Sữa đậu nành Vinamilk Super Soy (1 hộp ~180ml, 56.8 kcal/100ml)",
+          "amount_g": 180,
+          "calories": 102,
+          "protein_g": 4,
+          "carbs_g": 13.5,
+          "fat_g": 4
+        }
       ]
     }
   ],
