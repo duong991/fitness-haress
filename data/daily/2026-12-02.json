@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 509,
+  "macros": {
+    "protein_g": 32.6,
+    "carbs_g": 64.7,
+    "fat_g": 13.7
+  },
+  "meals": [
+    {
+      "id": "meal1",
+      "name": "Cơm + sụn heo hầm rau củ",
+      "time": "",
+      "items": [
+        { "name": "Cơm trắng (đã nấu)", "amount_g": 100, "calories": 130, "protein_g": 2.7, "carbs_g": 28.2, "fat_g": 0.3 },
+        { "name": "Sụn heo đã chần (ước tính ~130 kcal/100g, cân sống)", "amount_g": 100.7, "calories": 131, "protein_g": 20.1, "carbs_g": 0, "fat_g": 5 },
+        { "name": "Hành khô", "amount_g": 5.4, "calories": 4, "protein_g": 0.1, "carbs_g": 0.9, "fat_g": 0 },
+        { "name": "Cà chua", "amount_g": 45.9, "calories": 8, "protein_g": 0.4, "carbs_g": 1.8, "fat_g": 0.1 },
+        { "name": "Cà rốt", "amount_g": 43.3, "calories": 18, "protein_g": 0.4, "carbs_g": 4.2, "fat_g": 0.1 },
+        { "name": "Bí ngòi", "amount_g": 84.6, "calories": 14, "protein_g": 1, "carbs_g": 2.6, "fat_g": 0.3 }
+      ]
+    },
+    {
+      "id": "meal2",
+      "name": "Sữa đậu nành Vinamilk Super Soy",
+      "time": "",
+      "items": [
+        { "name": "Sữa đậu nành Vinamilk Super Soy (2 hộp ~180ml, 56.8 kcal/100ml)", "amount_g": 360, "calories": 204, "protein_g": 7.9, "carbs_g": 27, "fat_g": 7.9 }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": "Món sụn heo: 280g ăn = 280/1390 (≈20.1%) tổng nguyên liệu sống (500g sụn, 27g hành khô, 228g cà chua, 215g cà rốt, 420g bí ngòi); chưa gồm gia vị/dầu. Sữa giả định hộp 180ml."
+}
