@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "weight_kg": null,
+  "calories_target": 1480,
+  "calories_consumed": 1373,
+  "macros": {
+    "protein_g": 155.6,
+    "carbs_g": 129.7,
+    "fat_g": 22.5
+  },
+  "meals": [
+    {
+      "id": "meal1",
+      "name": "Cơm + gà xào rau củ",
+      "time": "",
+      "items": [
+        {
+          "name": "Cơm gạo lứt nấu chín",
+          "amount_g": 160,
+          "calories": 178,
+          "protein_g": 4.2,
+          "carbs_g": 36.8,
+          "fat_g": 1.4
+        },
+        {
+          "name": "Ức gà (món gà xào rau củ, 400g/1113g)",
+          "amount_g": 215.6,
+          "calories": 356,
+          "protein_g": 66.8,
+          "carbs_g": 0.0,
+          "fat_g": 7.8
+        },
+        {
+          "name": "Hành khô (món gà xào rau củ, ước tính)",
+          "amount_g": 14.7,
+          "calories": 11,
+          "protein_g": 0.4,
+          "carbs_g": 2.5,
+          "fat_g": 0.0
+        },
+        {
+          "name": "Cà chua (món gà xào rau củ, ước tính)",
+          "amount_g": 77.3,
+          "calories": 14,
+          "protein_g": 0.7,
+          "carbs_g": 3.0,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Cải bắp (món gà xào rau củ, ước tính)",
+          "amount_g": 58.2,
+          "calories": 15,
+          "protein_g": 0.8,
+          "carbs_g": 3.4,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Rau củ hỗn hợp (món gà xào rau củ, ước tính)",
+          "amount_g": 32.3,
+          "calories": 21,
+          "protein_g": 0.8,
+          "carbs_g": 4.4,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Dầu ăn (món gà xào rau củ, ước tính)",
+          "amount_g": 1.8,
+          "calories": 16,
+          "protein_g": 0.0,
+          "carbs_g": 0.0,
+          "fat_g": 1.8
+        }
+      ]
+    },
+    {
+      "id": "meal2",
+      "name": "Khoai nướng + cá khô",
+      "time": "",
+      "items": [
+        {
+          "name": "Khoai lang (khoai mật) nướng",
+          "amount_g": 200,
+          "calories": 172,
+          "protein_g": 3.2,
+          "carbs_g": 40.2,
+          "fat_g": 0.2
+        },
+        {
+          "name": "Cá khô (~ước tính theo cá tuyết khô USDA)",
+          "amount_g": 100,
+          "calories": 290,
+          "protein_g": 62,
+          "carbs_g": 0,
+          "fat_g": 2.4
+        }
+      ]
+    },
+    {
+      "id": "meal3",
+      "name": "Đồ uống",
+      "time": "",
+      "items": [
+        {
+          "name": "Sữa đậu nành Fami Nguyên Chất 200ml (nhãn: 50 kcal/100ml)",
+          "amount_g": 200,
+          "calories": 100,
+          "protein_g": 5.0,
+          "carbs_g": 13.4,
+          "fat_g": 2.8
+        },
+        {
+          "name": "Matcha latte ít đường (1 cốc ~300ml ước tính)",
+          "amount_g": 300,
+          "calories": 130,
+          "protein_g": 6,
+          "carbs_g": 14,
+          "fat_g": 5.5
+        },
+        {
+          "name": "Cà phê đen ít đường (1 cốc ~200ml ước tính)",
+          "amount_g": 200,
+          "calories": 16,
+          "protein_g": 0.3,
+          "carbs_g": 4,
+          "fat_g": 0
+        },
+        {
+          "name": "Sữa tươi tách béo 160ml (USDA)",
+          "amount_g": 160,
+          "calories": 54,
+          "protein_g": 5.4,
+          "carbs_g": 8.0,
+          "fat_g": 0.2
+        }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 8000,
+  "notes": ""
+}
