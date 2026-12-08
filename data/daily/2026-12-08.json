@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 975,
+  "macros": {
+    "protein_g": 71.0,
+    "carbs_g": 114.6,
+    "fat_g": 26.1
+  },
+  "meals": [
+    {
+      "id": "meal1",
+      "name": "Cơm gạo lứt + gà xào rau củ",
+      "time": "",
+      "items": [
+        {
+          "name": "Cơm gạo lứt nấu chín",
+          "amount_g": 100,
+          "calories": 111,
+          "protein_g": 2.6,
+          "carbs_g": 23,
+          "fat_g": 0.9
+        },
+        {
+          "name": "Ức gà (món gà xào rau củ, 300g/1113g)",
+          "amount_g": 161.7,
+          "calories": 267,
+          "protein_g": 50.1,
+          "carbs_g": 0.0,
+          "fat_g": 5.8
+        },
+        {
+          "name": "Hành khô (món gà xào rau củ, ước tính)",
+          "amount_g": 11.1,
+          "calories": 8,
+          "protein_g": 0.3,
+          "carbs_g": 1.9,
+          "fat_g": 0.0
+        },
+        {
+          "name": "Cà chua (món gà xào rau củ, ước tính)",
+          "amount_g": 58.0,
+          "calories": 10,
+          "protein_g": 0.5,
+          "carbs_g": 2.3,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Cải bắp (món gà xào rau củ, ước tính)",
+          "amount_g": 43.7,
+          "calories": 11,
+          "protein_g": 0.6,
+          "carbs_g": 2.5,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Rau củ hỗn hợp (món gà xào rau củ, ước tính)",
+          "amount_g": 24.3,
+          "calories": 16,
+          "protein_g": 0.6,
+          "carbs_g": 3.3,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Dầu ăn (món gà xào rau củ, ước tính)",
+          "amount_g": 1.3,
+          "calories": 12,
+          "protein_g": 0.0,
+          "carbs_g": 0.0,
+          "fat_g": 1.3
+        }
+      ]
+    },
+    {
+      "id": "meal2",
+      "name": "Sữa, sữa chua, lựu, bánh trưng",
+      "time": "",
+      "items": [
+        {
+          "name": "Sữa tươi Vinamilk 180ml (nhãn: 74.8 kcal/100ml)",
+          "amount_g": 180,
+          "calories": 135,
+          "protein_g": 5.2,
+          "carbs_g": 13.9,
+          "fat_g": 6.5
+        },
+        {
+          "name": "Sữa chua ít đường Vinamilk (~100g/hộp ước tính)",
+          "amount_g": 100,
+          "calories": 89,
+          "protein_g": 3.2,
+          "carbs_g": 13.5,
+          "fat_g": 2.6
+        },
+        {
+          "name": "Lựu to (~140g hạt ước tính)",
+          "amount_g": 140,
+          "calories": 116,
+          "protein_g": 2.4,
+          "carbs_g": 26.2,
+          "fat_g": 1.7
+        },
+        {
+          "name": "Bánh trưng (~100g ước tính)",
+          "amount_g": 100,
+          "calories": 200,
+          "protein_g": 5.5,
+          "carbs_g": 28,
+          "fat_g": 7
+        }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": ""
+}
