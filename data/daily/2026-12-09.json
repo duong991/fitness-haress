@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-09",
+  "weight_kg": null,
+  "calories_target": 1430,
+  "calories_consumed": 853,
+  "macros": {
+    "protein_g": 51.9,
+    "carbs_g": 86.9,
+    "fat_g": 32.5
+  },
+  "meals": [
+    {
+      "id": "meal1",
+      "name": "Cơm + súp lơ, cà rốt + hỗn hợp cà chua sụn thịt xay",
+      "time": "",
+      "items": [
+        {
+          "name": "Cơm trắng nấu chín",
+          "amount_g": 100,
+          "calories": 130,
+          "protein_g": 2.7,
+          "carbs_g": 28.2,
+          "fat_g": 0.3
+        },
+        {
+          "name": "Súp lơ luộc",
+          "amount_g": 96,
+          "calories": 22,
+          "protein_g": 1.8,
+          "carbs_g": 4.2,
+          "fat_g": 0.4
+        },
+        {
+          "name": "Cà rốt luộc",
+          "amount_g": 68,
+          "calories": 24,
+          "protein_g": 0.5,
+          "carbs_g": 5.6,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Cà chua (hỗn hợp 200g/799g)",
+          "amount_g": 34.8,
+          "calories": 6,
+          "protein_g": 0.3,
+          "carbs_g": 1.4,
+          "fat_g": 0.1
+        },
+        {
+          "name": "Sụn heo (ước tính) (hỗn hợp 200g/799g)",
+          "amount_g": 90.1,
+          "calories": 135,
+          "protein_g": 17.1,
+          "carbs_g": 0,
+          "fat_g": 7.2
+        },
+        {
+          "name": "Thịt heo xay 80/20 (ước tính) (hỗn hợp 200g/799g)",
+          "amount_g": 75.1,
+          "calories": 197,
+          "protein_g": 12.9,
+          "carbs_g": 0,
+          "fat_g": 15.9
+        }
+      ]
+    },
+    {
+      "id": "meal2",
+      "name": "Sữa tươi, bánh trưng",
+      "time": "",
+      "items": [
+        {
+          "name": "Sữa tươi không đường tách béo (300ml)",
+          "amount_g": 300,
+          "calories": 105,
+          "protein_g": 10.2,
+          "carbs_g": 14.7,
+          "fat_g": 0.3
+        },
+        {
+          "name": "Bánh trưng (ước tính)",
+          "amount_g": 117,
+          "calories": 234,
+          "protein_g": 6.4,
+          "carbs_g": 32.8,
+          "fat_g": 8.2
+        }
+      ]
+    }
+  ],
+  "workout": {
+    "completed": false,
+    "session_name": "",
+    "duration_minutes": 0,
+    "total_volume_kg": 0,
+    "exercises": []
+  },
+  "steps": 0,
+  "steps_target": 7000,
+  "notes": "",
+  "habits_done": []
+}
